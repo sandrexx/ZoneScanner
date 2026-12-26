@@ -1,0 +1,46 @@
+[
+ {
+  "install": "build/zonescanner.cpk"
+ },
+ {
+  "expect_pkg": {
+   "name": "Zone Scanner",
+   "entries": 1,
+   "kind": "app"
+  }
+ },
+ {
+  "run": "Zone Scanner",
+  "entry": 0,
+  "seconds": 2
+ },
+ {
+  "expect_log": "zones read"
+ },
+ {
+  "tool": "emulator_status",
+  "expect": "\"led_red_tx\": false"
+ },
+ {
+  "screenshot": "build/shots/zones.png"
+ },
+ {
+  "press": "HASH"
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "screenshot": "build/shots/heard.png"
+ },
+ {
+  "press": "EXIT"
+ },
+ {
+  "wait": 0.5
+ },
+ {
+  "tool": "emulator_status",
+  "expect": "\"fault\": \"\""
+ }
+]

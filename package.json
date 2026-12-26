@@ -1,0 +1,36 @@
+{
+  "name": "Zone Scanner",
+  "version": "1.0",
+  "author": "IZ8UYT Sandro",
+  "desc": "Searches your memory zones, stops where somebody talks",
+  "kind": "app",
+  "categories": [
+    "radio",
+    "utility"
+  ],
+  "description": "Zone Scanner searches the memory channels of the zones you mark and stops where somebody talks. It stays there until you press #, so you have time to answer. KEYS: 1-0 mark zones, * all, OK start. While it searches: UP / DOWN pick a channel heard before, OK goes there, # next zone. Stopped: PTT talks on that channel with its own shift and tone, # goes on, * always skips the channel, OK stays on it and leaves the app. The screen shows the level (S and dBm), tone, shift, power and how often the channel was heard. It is silent while it searches. FM broadcast channels are left out; your channels are never changed. It never transmits by itself. Transmitting needs an amateur radio licence, or a radio approved for that service: what you may use is your own responsibility. Source (GPL v3): github.com/sandrexx/ZoneScanner",
+  "perms": [
+    "radio",
+    "tx"
+  ],
+  "icon": "icon.png",
+  "icon_style": "color",
+  "icon_fg": "#FFE14A",
+  "icon_bg": "#0C1C46",
+  "components": [
+    {
+      "kind": "app",
+      "bin": "build/main.bin"
+    }
+  ],
+  "entries": [
+    {
+      "name": "Zone Scanner",
+      "comp": 0,
+      "id": 0,
+      "menu": true,
+      "size": "standard"
+    }
+  ],
+  "data_kb": 4
+}

@@ -1,0 +1,99 @@
+{
+ "summary": "Zone Scanner searches the memory channels of the zones you mark, stops where somebody talks and waits there, so you can answer with PTT.",
+ "requires": [
+  "memory channels stored in the radio",
+  "an antenna for their bands",
+  "an amateur radio licence (or a radio approved for that service) to transmit",
+  "permissions 'radio' (search and select channels) and 'tx' (PTT)"
+ ],
+ "screens": [
+  {
+   "name": "ZONES",
+   "what": "the 10 zones with the number of channels it can search; green = marked"
+  },
+  {
+   "name": "SEARCH",
+   "what": "the channel of this moment, the level of every channel as bars and the last channels heard; silent"
+  },
+  {
+   "name": "STOPPED",
+   "what": "green while somebody talks: name, frequency, zone, S meter, tone, shift, power and how often it was heard"
+  },
+  {
+   "name": "HEARD",
+   "what": "the channels heard since the app was opened, newest first"
+  },
+  {
+   "name": "SKIPPED",
+   "what": "the channels it never stops on"
+  }
+ ],
+ "keys": [
+  {
+   "key": "1-0",
+   "action": "ZONES: mark or unmark a zone"
+  },
+  {
+   "key": "OK (MENU)",
+   "action": "ZONES: start; SEARCH: stop; STOPPED: stay on this channel and leave the app; HEARD: go to the channel; SKIPPED: put it back"
+  },
+  {
+   "key": "*",
+   "action": "ZONES: all zones; STOPPED: always skip this channel; HEARD: clear the list; SKIPPED: put all back"
+  },
+  {
+   "key": "#",
+   "action": "ZONES: heard list, once more: skipped list; SEARCH: next zone; STOPPED: go on searching"
+  },
+  {
+   "key": "UP / DOWN",
+   "action": "SEARCH: wait and pick a channel heard before, then OK goes there and # goes on"
+  },
+  {
+   "key": "PTT",
+   "action": "STOPPED: talk on this channel with its shift and tone; it does nothing while searching"
+  },
+  {
+   "key": "EXIT",
+   "action": "back; on ZONES: leave, the radio is as it was before"
+  }
+ ],
+ "how_to": [
+  {
+   "task": "find somebody",
+   "steps": [
+    "press 1-0 to mark your zones, or * for all",
+    "press OK and wait",
+    "it stops where somebody talks: listen, answer with PTT",
+    "press # to go on"
+   ]
+  },
+  {
+   "task": "leave out a channel that is always busy or noisy",
+   "steps": [
+    "when it stops there, press *",
+    "to put it back: # and # again on the first page, pick it, OK"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "It passes a channel where somebody talks",
+   "a": "The signal must be 10 dB above the noise and open the radio's own squelch. Check the squelch level and the RX tone of the channel."
+  },
+  {
+   "q": "A zone says FM radio: no",
+   "a": "FM broadcast stations are always on the air, so they are left out."
+  },
+  {
+   "q": "The noise is high with the USB cable connected",
+   "a": "Computers and cables make noise on 2 m: disconnect the cable."
+  }
+ ],
+ "limits": [
+  "it never writes your channels: marked zones and skipped channels are kept in the app",
+  "up to 64 skipped and 20 heard channels",
+  "the air band is receive only",
+  "where PTT works and with how much power is what you set in the radio"
+ ]
+}
